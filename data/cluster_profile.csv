@@ -1,0 +1,5 @@
+analytics_cluster,complaints,mean_loss,mean_reporting_delay,mean_response_time,mean_recovery,cross_state_share
+0,335,8280.6,51.23,28.26,19.83,0.35
+1,2975,464.17,9.28,19.75,2.61,0.13
+2,2261,24945.72,9.0,20.0,65.7,0.33
+3,1429,1734.51,9.64,20.13,8.97,1.0

@@ -1,0 +1,5 @@
+coordination_level,complaints,mean_states,mean_response_hours,mean_recovery,evidence_preservation,interagency_coordination
+Limited,847,3.518,20.752,26.108,0.738,0.502
+Moderate,1235,3.525,20.675,23.715,0.732,0.511
+Single-state,4302,1.0,20.229,25.428,0.715,0.513
+Strong,616,3.492,19.584,24.301,0.68,0.523
